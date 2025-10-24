@@ -4,8 +4,13 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1.0.100"
+asynchronous-codec = "0.7.0"
 automerge = "0.7.0"
 either = "1.15.0"
+futures = { version = "0.3.31" }
+futures-bounded = { version = "0.3.0", features = ["tokio"] }
 libp2p = { workspace = true }
 quick-protobuf = "0.8.1"
+quick-protobuf-codec = "0.3.1"
 tracing = "0.1.41"

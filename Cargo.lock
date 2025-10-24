@@ -1042,6 +1042,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "futures-bounded"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b604752cefc5aa3ab98992a107a8bd99465d2825c1584e0b60cb6957b21e19d7"
+dependencies = [
+ "futures-util",
+ "tokio",
+]
+
+[[package]]
 name = "futures-channel"
 version = "0.3.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1819,10 +1829,15 @@ dependencies = [
 name = "libp2p-automerge"
 version = "0.1.0"
 dependencies = [
+ "anyhow",
+ "asynchronous-codec",
  "automerge",
  "either",
+ "futures",
+ "futures-bounded 0.3.0",
  "libp2p",
  "quick-protobuf",
+ "quick-protobuf-codec",
  "tracing",
 ]
 
@@ -1836,7 +1851,7 @@ dependencies = [
  "asynchronous-codec",
  "either",
  "futures",
- "futures-bounded",
+ "futures-bounded 0.2.4",
  "futures-timer",
  "libp2p-core",
  "libp2p-identity",
@@ -1896,7 +1911,7 @@ dependencies = [
  "asynchronous-codec",
  "either",
  "futures",
- "futures-bounded",
+ "futures-bounded 0.2.4",
  "futures-timer",
  "libp2p-core",
  "libp2p-identity",
@@ -1987,7 +2002,7 @@ dependencies = [
  "asynchronous-codec",
  "either",
  "futures",
- "futures-bounded",
+ "futures-bounded 0.2.4",
  "futures-timer",
  "libp2p-core",
  "libp2p-identity",
@@ -2034,7 +2049,7 @@ dependencies = [
  "either",
  "fnv",
  "futures",
- "futures-bounded",
+ "futures-bounded 0.2.4",
  "futures-timer",
  "libp2p-core",
  "libp2p-identity",
@@ -2206,7 +2221,7 @@ dependencies = [
  "bytes",
  "either",
  "futures",
- "futures-bounded",
+ "futures-bounded 0.2.4",
  "futures-timer",
  "libp2p-core",
  "libp2p-identity",
@@ -2252,7 +2267,7 @@ dependencies = [
  "async-trait",
  "cbor4ii",
  "futures",
- "futures-bounded",
+ "futures-bounded 0.2.4",
  "libp2p-core",
  "libp2p-identity",
  "libp2p-swarm",

@@ -33,7 +33,10 @@ message Document {
 }
 
 message Message {
-  oneof msg {
+  optional string protocol_version = 100;
+  optional string agent_version = 101;
+
+  oneof MessageType {
     DocumentSyncMessage sync_message = 1;
     DocumentSyncError sync_error = 2;
     AvailableDocuments available_documents = 3;
